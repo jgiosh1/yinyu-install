@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>assets</key>
+			<array>
+				<dict>
+					<key>kind</key>
+					<string>software-package</string>
+					<key>url</key>
+					<!-- 换成签过名的 IPA 在 HTTPS 服务器上的完整地址 -->
+					<string>https://你的域名/音屿.ipa</string>
+				</dict>
+			</array>
+			<key>metadata</key>
+			<dict>
+				<key>bundle-identifier</key>
+				<string>com.nianxin.music</string>
+				<key>bundle-version</key>
+				<string>5.3.11</string>
+				<key>kind</key>
+				<string>software</string>
+				<key>title</key>
+				<string>音屿</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

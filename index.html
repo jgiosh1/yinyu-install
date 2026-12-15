@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>音屿 · 安装</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{min-height:100dvh;display:flex;align-items:center;justify-content:center;
+    font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    background:radial-gradient(120% 90% at 50% 0%,#2a2118 0%,#14100c 55%,#0b0908 100%);
+    color:#f3e9d7;padding:24px}
+  .card{width:100%;max-width:360px;text-align:center;
+    background:rgba(255,244,220,.06);border:1px solid rgba(255,220,160,.18);
+    border-radius:28px;padding:36px 28px 30px;
+    backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+    box-shadow:0 24px 60px rgba(0,0,0,.45)}
+  .icon{width:96px;height:96px;margin:0 auto 18px;border-radius:24px;
+    background:linear-gradient(145deg,rgba(255,226,170,.28),rgba(255,226,170,.06));
+    border:1px solid rgba(255,220,160,.35);
+    display:flex;align-items:center;justify-content:center;
+    font-size:44px;color:#f6d488}
+  h1{font-size:26px;letter-spacing:.35em;text-indent:.35em;font-weight:600}
+  .ver{margin-top:8px;font-size:13px;color:rgba(243,233,215,.55)}
+  .desc{margin:16px 0 26px;font-size:14px;line-height:1.7;color:rgba(243,233,215,.75)}
+  .btn{display:block;width:100%;padding:16px 0;border-radius:16px;
+    background:linear-gradient(180deg,#f2cd7e,#dfae4e);color:#241a08;
+    font-size:17px;font-weight:700;text-decoration:none;letter-spacing:.1em;
+    box-shadow:0 10px 26px rgba(223,174,78,.35)}
+  .btn:active{transform:scale(.98)}
+  .tip{margin-top:20px;font-size:12px;line-height:1.8;color:rgba(243,233,215,.45);text-align:left}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">♪</div>
+    <h1>音屿</h1>
+    <div class="ver">版本 5.3.11 · iOS</div>
+    <p class="desc">聚合搜索 · 歌单导入<br>高级音效 · 液态玻璃</p>
+    <!-- 把 manifest.plist 放到 HTTPS 服务器后，将下面链接里的地址换成它的完整 https 地址 -->
+    <a class="btn" href="itms-services://?action=download-manifest&url=https://你的域名/manifest.plist">点击安装</a>
+    <p class="tip">
+      安装说明：<br>
+      1. 请用 Safari 打开本页，点击上方按钮；<br>
+      2. 弹窗点「安装」，回桌面等图标装完；<br>
+      3. 首次打开若提示未受信任，到「设置 → 通用 → VPN与设备管理」里信任开发者。
+    </p>
+  </div>
+</body>
+</html>
